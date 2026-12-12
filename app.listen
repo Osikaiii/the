@@ -1,0 +1,2 @@
+const { version } = require('../package.json');
+app.get('/version', (req, res) => res.json({ version }));
